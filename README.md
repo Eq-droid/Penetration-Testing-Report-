@@ -1,4 +1,4 @@
-# Penetration Testing Report — Incident Response & Cyber Threat Intel
+# Penetration Testing Report (Incident Response & Cyber Threat Intel)
 
 A vulnerability assessment and penetration testing report conducted between **March 29 and April 8, 2025** (Report dated **April 8, 2025**) covering network reconnaissance, automated vulnerability scanning with Nessus, and targeted exploitation/verification against a lab target environment.
 
